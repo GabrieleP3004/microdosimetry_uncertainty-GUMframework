@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+title: >-
+  microdosimetry_uncertainty-GUMframework: analytical and numerical propagation
+  of uncertainties in microdosimetry
+message: >-
+  If you use this software, please cite both the software itself and the
+  paper it implements.
+type: software
+authors:
+  - given-names: Gabriele
+    family-names: Parisi
+    email: g.parisi3004@gmail.com
+    orcid: 'https://orcid.org/0000-0001-5777-1269'
+repository-code: >-
+  https://github.com/GabrieleP3004/microdosimetry_uncertainty-GUMframework
+license: BSD-3-Clause
+version: 1.0.0
+date-released: '2026-11-27'
+abstract: >-
+  Python implementation of two independent, GUM-compliant methods for
+  propagating uncertainties through the microdosimetric measurement model: the
+  GUM uncertainty framework (analytical law of propagation of uncertainty, with
+  sensitivity coefficients derived for simulated spectra and for single,
+  double and quadratic amplitude-to-lineal-energy calibrations) and the
+  numerical propagation of uncertainty (Monte Carlo, after GUM Supplement 1),
+  which serves as the reference the analytical framework is validated against.
+keywords:
+  - microdosimetry
+  - measurement uncertainty
+  - GUM
+  - law of propagation of uncertainty
+  - Monte Carlo
+  - lineal energy
+  - radiation dosimetry
+preferred-citation:
+  type: article
+  title: >-
+    Analytical uncertainty propagation in microdosimetry: a GUM-based approach
+  status: submitted
+  authors:
+    - given-names: Gabriele
+      family-names: Parisi
+      email: g.parisi3004@gmail.com
+      orcid: 'https://orcid.org/0000-0001-5777-1269'
+    - given-names: Giuseppe
+      family-names: Schettino
+      orcid: 'https://orcid.org/0000-0003-3284-3953'
+  journal: >-
+    Measurement: Journal of the International Measurement Confederation
+  notes: >-
+    Submitted. Update this entry with the volume, pages, year and DOI once the
+    paper is published.
