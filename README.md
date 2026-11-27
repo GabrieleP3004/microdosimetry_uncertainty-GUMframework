@@ -1,5 +1,7 @@
 # microdosimetry_uncertainty-GUMframework
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24584276.svg)](https://doi.org/10.5281/zenodo.24584276)
+
 Set of Python functions to handle the propagation of uncertainties in microdosimetry following a GUM-framework approach.
 
 The package implements **two independent uncertainty propagation methods** for experimental and simulated
@@ -36,6 +38,14 @@ If you use this code, please cite:
 
 > G. Parisi and G. Schettino, *Analytical uncertainty propagation in microdosimetry: a GUM-based approach*,
 > **submitted to Measurement, the Journal of the International Measurement Confederation**.
+
+and the archived software itself:
+
+> G. Parisi, *microdosimetry_uncertainty-GUMframework*. Zenodo.
+> [doi:10.5281/zenodo.24584276](https://doi.org/10.5281/zenodo.24584276)
+
+That DOI is the **concept DOI**: it always resolves to the latest release. Each release also carries its own
+version DOI, shown on its Zenodo record -- use that one if you need to pin the exact code behind a result.
 
 That paper presents the framework implemented here and validates it against the numerical (Monte Carlo)
 propagation of uncertainty. It is the reference for the derivations, the validation procedure and the

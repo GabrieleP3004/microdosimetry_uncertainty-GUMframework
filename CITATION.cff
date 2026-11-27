@@ -15,6 +15,12 @@ repository-code: >-
   https://github.com/GabrieleP3004/microdosimetry_uncertainty-GUMframework
 license: BSD-3-Clause
 version: 1.0.0
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24584276
+    description: >-
+      Concept DOI, which always resolves to the latest archived version of the
+      software. Cite this one unless you need to pin an exact version.
 date-released: '2026-11-27'
 abstract: >-
   Python implementation of two independent, GUM-compliant methods for
